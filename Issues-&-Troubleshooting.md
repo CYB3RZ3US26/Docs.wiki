@@ -6,3 +6,6 @@ See the [Setup Issues & Troubleshooting section](https://github.com/openflixr/Do
 
 # Applications
 See the [Applications Issues & Troubleshooting section](https://github.com/openflixr/Docs/wiki/Applications#issues--troubleshooting)
+
+# Hypervisors
+TBC
