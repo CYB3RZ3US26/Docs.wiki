@@ -7,9 +7,9 @@
   1. [Setup](https://github.com/openflixr/Docs/wiki/Setup#general)
   1. [Post-setup steps](https://github.com/openflixr/Docs/wiki/Setup#post-setup-steps)
      * [Folder Mounting](https://github.com/openflixr/Docs/wiki/_new#mounting-folders)
-     * Application Config
+     * [Application Config](https://github.com/openflixr/Docs/wiki/Applications#configuration)
 
 **Troubleshooting**
-  * Virtual Machines
+  * Hypervisors (Virtual Machine issues)
   * [Setup](https://github.com/openflixr/Docs/wiki/Setup#issues)
-  * Applications
+  * [Applications](https://github.com/openflixr/Docs/wiki/Applications#issues--troubleshooting)
