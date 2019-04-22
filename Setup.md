@@ -14,8 +14,11 @@
    * **NOTE**: DO NOT get impatient and just skip ahead. **This has been known to cause issues.**
 1. Go to http://x.x.x.x/setup
 1. Update OpenFLIXR by running `sudo updateopenflixr`
+   * This can take a while, so be patient. 
+   * It is normal to see "OpenFLIXR update is waiting for apt release..." for long periods of time with no indication of progress. Just wait.
 1. Once completed, start the setup by running `sudo setupopenflixr`
-1. Once completed, come back here
+   * This script will walk you through steps to get you mostly up-and-running.
+1. Once completed, come back here and complete the items in [Post-setup steps(https://github.com/openflixr/Docs/wiki/Setup#post-setup-steps) below.
 
 ## Post-setup steps
 Once you have completed the setup, you will need to do the following:
