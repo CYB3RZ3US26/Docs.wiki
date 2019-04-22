@@ -27,13 +27,13 @@ Once you have completed the setup, you will need to do the following:
   * [Plex](https://github.com/openflixr/Docs/wiki/Applications#plex)
 
 # Issues & Troubleshooting
-## I try to run the setup and get "command not found"
+### I try to run the setup and get "command not found"
 Run the following and it should work again
 ```bash
 sudo chmod +x /usr/local/bin/setupopenflixr
 sudo chmod +x /usr/bin/setupopenflixr
 ```
-## Setup fails when it tries to configure Let's Encrypt
+### Setup fails when it tries to configure Let's Encrypt
 This could be for a couple of reasons.  
 Make sure that
 * `{YOUR_DOMAIN}` and `www.{YOUR_DOMAIN}` are both A records pointing to your Public IP address
@@ -46,7 +46,7 @@ sudo nginx -t
 ```
 If that fails for any reason, it will need to be fixed.
 
-## Log submitting
+### Log submitting
 If there are any issues with the script that cause it to error while running, it will let you know and ask to submit the logs for you or direct you to this section.
 
 You can submit logs at any point by running
