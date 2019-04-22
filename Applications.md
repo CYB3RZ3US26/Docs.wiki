@@ -2,39 +2,39 @@
 | ------ | ------ | ------ |
 | AutoSub | /autosub | TBC |
 | ComicReader | /plex | TBC |
-| Couchpotatoo | /couchpotato | TBC |
+| Couchpotatoo | /couchpotato | /opt/CouchPotato/ |
 | Grav | / | TBC |
 | Home-Assistant | /hass | TBC |
-| Headphones | /headphones | TBC |
-| HTPC Manager| /htpc | TBC |
-| Jackett | /jackett | TBC |
-| LazyLibrarian | /librarian | TBC |
+| Headphones | /headphones | /opt/headphones/ |
+| HTPC Manager| /htpc | /opt/HTPCManager/userdata/ |
+| Jackett | /jackett | /root/.config/Jackett/ |
+| LazyLibrarian | /librarian | /opt/LazyLibrarian/ |
 | Netdata | /netdata | TBC |
-| Lidarr | /lidarr | TBC |
+| Lidarr | /lidarr | /home/openflixr/.config/Lidarr/ |
 | Monit | /monit | TBC |
 | Moped | / moped | TBC |
-| Mopidy | / mopidy | TBC |
-| Mopify | / mopify | TBC |
-| Mylar | /mylar | TBC |
+| Mopidy | / mopidy | /root/.config/mopidy-mopify/ |
+| Mopify | / mopify | /root/.config/mopidy-mopify/ |
+| Mylar | /mylar | /opt/Mylar/ |
 | NZBget | /nzbget | TBC |
-| NXBHydra2 | /nzbhydra | TBC |
+| NXBHydra2 | /nzbhydra | /opt/nzbhydra2/data/ |
 | Ombi | /request | TBC |
 | OpenFLIXR Landing Page | /openflixr | TBC |
-| OpenFLIXR Wizard | /setup | TBC |
-| Pi-hole | /pihole | TBC |
-| Plex Media Server | /plex | TBC |
+| OpenFLIXR Wizard | /setup | /openflixr | /usr/share/nginx/html/setup/|
+| Pi-hole | /pihole | /etc/pihole/ |
+| Plex Media Server | /plex | /var/lib/plexmediaserver/Library/Application Support/Plex Media Server/ |
 | PlexRequestChannel | /plex | TBC |
 | Portainer | /portainer | TBC |
-| qBittorrent | /torrent | TBC |
-| Radarr | /radarr | TBC |
+| qBittorrent | /torrent | /root/.config/qBittorrent |
+| Radarr | /radarr | /root/.config/Radarr/ |
 | Rtail | /log | TBC |
-| SABnzbd | /sabnzbd | TBC |
-| SickChill | /sickrage | TBC |
-| Sonarr | /sonarr | TBC |
+| SABnzbd | /sabnzbd | /home/openflixr/.sabnzbd/ |
+| SickChill | /sickrage | /opt/sickrage/ |
+| Sonarr | /sonarr | /root/.config/NzbDrone/ |
 | Spotweb | /spotweb | TBC |
 | Sub-Zero | /plex | TBC |
 | Syncthing | /syncthing | TBC |
-| Tautulli | /plexpy | TBC |
+| Tautulli | /plexpy | /opt/plexpy/ |
 | Ubooquity | /comics | TBC |
 | Webmin | /webmin | TBC |
 | phpMyAdmin | /phpmyadmin | TBC |
