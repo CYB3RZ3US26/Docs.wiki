@@ -9,7 +9,7 @@
    * For [Parallels Desktop](https://drive.google.com/open?id=1JV6vA0wuVoOzjinEpwbnJW3yPpKXnGoh)
    * For [KVM / unRAID](https://drive.google.com/open?id=1_g-PWanfQEXGDZanVoG0X8TcfgF3axOS)
    * For [Hyper-V](https://drive.google.com/open?id=1vtwGEDE2jZa-gptlEGLzFbQMDevyJyOb)
-1. Import
+1. Import it into your hypervisor
 1. Power on and let it sit there for ~15 minutes
    * **NOTE**: DO NOT get impatient and just skip ahead. **This has been known to cause issues.**
 1. Go to http://x.x.x.x/setup
