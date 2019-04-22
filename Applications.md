@@ -43,8 +43,7 @@
 # Configuration
 While most of the configuration is handled by the setup script, there are still some things that need to be done manually. Any applications that have specific manual configurations that need to be done will be listed here.
 ## Plex
-To claim and configure Plex, go to http://x.x.x.x:32400/web/
-Plex will guide you through the rest!
+To claim and configure Plex, go to http://x.x.x.x:32400/web/ and Plex will guide you through the rest!
 
 # Issues & Troubleshooting
 TBC
