@@ -10,8 +10,8 @@
    * For [KVM / unRAID](https://drive.google.com/open?id=1_g-PWanfQEXGDZanVoG0X8TcfgF3axOS)
    * For [Hyper-V](https://drive.google.com/open?id=1vtwGEDE2jZa-gptlEGLzFbQMDevyJyOb)
 1. Import it into your hypervisor
-1. Power on and let it sit there for ~15 minutes
-   * **NOTE**: DO NOT get impatient and just skip ahead. **This has been known to cause issues.**
+1. Power on and let it sit there for ~15 minutes  
+   **NOTE**: DO NOT get impatient and just skip ahead. **This has been known to cause issues.**
 1. Go to http://x.x.x.x/setup
 1. Update OpenFLIXR by running `sudo updateopenflixr`
    * This can take a while, so be patient. 
@@ -33,6 +33,18 @@ Run the following and it should work again
 sudo chmod +x /usr/local/bin/setupopenflixr
 sudo chmod +x /usr/bin/setupopenflixr
 ```
+## Setup fails when it tries to configure Let's Encrypt
+This could be for a couple of reasons.  
+Make sure that
+* `{YOUR_DOMAIN}` and `www.{YOUR_DOMAIN}` are both A records pointing to your Public IP address
+* Ports 80 and 443 are forwarded to OpenFLIXR
+
+If they aren't, do that and then re-run the setup.
+If you had already done that, run the following to make sure the nginx web server can run
+```bash
+sudo nginx -t
+```
+If that fails for any reason, it will need to be fixed.
 
 ## Log submitting
 If there are any issues with the script that cause it to error while running, it will let you know and ask to submit the logs for you or direct you to this section.
