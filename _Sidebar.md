@@ -2,3 +2,18 @@
 * [Website](https://www.openflixr.com/)
 * [Forum](https://www.openflixr.com/forum)
 * [![Discord chat](https://img.shields.io/discord/505749119802015756.svg?logo=discord)](https://discord.gg/PcCErTQ)
+***
+**Getting Started**
+  1. Recommended reading
+  1. [Setup](https://github.com/openflixr/Docs/wiki/Setup#general)
+  1. Post-setup steps
+     * Folder Mounting
+     * Application Config
+       * Plex
+       * Usenet
+       * Torrents
+
+**Troubleshooting**
+  * Virtual Machines
+  * [Setup](https://github.com/openflixr/Docs/wiki/Setup#issues)
+  * Applications
