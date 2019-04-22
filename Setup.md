@@ -24,7 +24,7 @@
 Once you have completed the setup, you will need to do the following:
 * [Mount your media folders](https://github.com/openflixr/Docs/wiki/_new#mounting-folders)
 * [Configure applications](https://github.com/openflixr/Docs/wiki/Applications#configuration)
-  * Plex
+  * [Plex](https://github.com/openflixr/Docs/wiki/Applications#plex)
 
 # Issues & Troubleshooting
 ## I try to run the setup and get "command not found"
