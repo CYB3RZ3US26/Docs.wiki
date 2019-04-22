@@ -1,7 +1,37 @@
-# General
-Work in Progress
+# Getting set up
+## Requirements
+   Default specs are 2vCPU, 3GB RAM and a 100GB disk. You can add more vCPU’s and RAM to your liking.
+   For detailed hardware specs, [have a look here](http://www.openflixr.com/forum/discussion/81/hardware-specs-for-openflixr).
+## Setup steps
+1. Install Virtualbox or use your own favorite hypervisor
+1. Download OpenFLIXR VM image/disk
+   * For [VirtualBox / VMWare](https://drive.google.com/open?id=1Ooac-HFcSID4vSSy5Mmtu1c5dSsnlXtQ)
+   * For [Parallels Desktop](https://drive.google.com/open?id=1JV6vA0wuVoOzjinEpwbnJW3yPpKXnGoh)
+   * For [KVM / unRAID](https://drive.google.com/open?id=1_g-PWanfQEXGDZanVoG0X8TcfgF3axOS)
+   * For [Hyper-V](https://drive.google.com/open?id=1vtwGEDE2jZa-gptlEGLzFbQMDevyJyOb)
+1. Import
+1. Power on and let it sit there for ~15 minutes
+   * **NOTE**: DO NOT get impatient and just skip ahead. **This has been known to cause issues.**
+1. Go to http://x.x.x.x/setup
+1. Update OpenFLIXR by running `sudo updateopenflixr`
+1. Once completed, start the setup by running `sudo setupopenflixr`
+1. Once completed, come back here
 
-# Log submitting
+## Post-setup steps
+Once you have completed the setup, you will need to do the following:
+* Mount your media folders
+* Configure applications
+  * Plex
+
+# Issues & Troubleshooting
+## I try to run the setup and get "command not found"
+Run the following and it should work again
+```bash
+sudo chmod +x /usr/local/bin/setupopenflixr
+sudo chmod +x /usr/bin/setupopenflixr
+```
+
+## Log submitting
 If there are any issues with the script that cause it to error while running, it will let you know and ask to submit the logs for you or direct you to this section.
 
 If the automatic submission doesn't work, you will need to manually provide logs for troubleshooting.
@@ -14,11 +44,4 @@ You can submit logs at any point by running
 ```bash
 sudo setupopenflixr -l
 ```
-
-# Issues
-## I try to run the setup and get "command not found"
-Run the following and it should work again
-```bash
-sudo chmod +x /usr/local/bin/setupopenflixr
-sudo chmod +x /usr/bin/setupopenflixr
-```
+*NOTE*: Logs can only be submitted once per version.
