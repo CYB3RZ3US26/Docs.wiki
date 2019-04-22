@@ -40,5 +40,8 @@
 | phpMyAdmin | /phpmyadmin | TBC |
 | WebTools | :33400 | TBC |
 
+# Configuration
+TBC
+
 # Issues & Troubleshooting
 TBC
