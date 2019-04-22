@@ -9,7 +9,8 @@
      * [Folder Mounting](https://github.com/openflixr/Docs/wiki/_new#mounting-folders)
      * [Application Config](https://github.com/openflixr/Docs/wiki/Applications#configuration)
 
-**Troubleshooting**
-  * Hypervisors (Virtual Machine issues)
-  * [Setup](https://github.com/openflixr/Docs/wiki/Setup#issues)
+**[Issues & Troubleshooting](https://github.com/openflixr/Docs/wiki/Issues-&-Troubleshooting)**
+  * [General](https://github.com/openflixr/Docs/wiki/Issues-&-Troubleshooting#general)
+  * [Setup](https://github.com/openflixr/Docs/wiki/Setup#issues--troubleshooting)
   * [Applications](https://github.com/openflixr/Docs/wiki/Applications#issues--troubleshooting)
+  * [Hypervisors (Virtual Machine issues)](https://github.com/openflixr/Docs/wiki/Issues-&-Troubleshooting#hypervisors)
