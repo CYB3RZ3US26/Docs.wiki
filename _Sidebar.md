@@ -4,14 +4,10 @@
 * [![Discord chat](https://img.shields.io/discord/505749119802015756.svg?logo=discord)](https://discord.gg/PcCErTQ)
 ***
 **Getting Started**
-  1. Recommended reading
   1. [Setup](https://github.com/openflixr/Docs/wiki/Setup#general)
-  1. Post-setup steps
+  1. [Post-setup steps](https://github.com/openflixr/Docs/wiki/Setup#post-setup-steps)
      * Folder Mounting
      * Application Config
-       * Plex
-       * Usenet
-       * Torrents
 
 **Troubleshooting**
   * Virtual Machines
