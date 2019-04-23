@@ -46,6 +46,20 @@ sudo nginx -t
 ```
 If that fails for any reason, it will need to be fixed.
 
+### I run the setup and get `jq: command not found`
+jq didn't get installed like it was supposed to. To fix this run
+```bash
+sudo setupopenflixr -i
+```
+If that fails for some reason
+1. Report it
+1. Then run  
+   ```bash
+   sudo apt-get -y update
+   apt-get -y install jq
+   ```
+Once jq is installed, run the setup again
+
 ### Log submitting
 If there are any issues with the script that cause it to error while running, it will let you know and ask to submit the logs for you or direct you to this section.
 
