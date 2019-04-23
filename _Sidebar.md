@@ -4,7 +4,7 @@
 * [![Discord chat](https://img.shields.io/discord/505749119802015756.svg?logo=discord)](https://discord.gg/PcCErTQ)
 ***
 **Getting Started**
-  1. [Setup](https://github.com/openflixr/Docs/wiki/Setup#general)
+  1. [Setup](https://github.com/openflixr/Docs/wiki/Setup#getting-set-up)
   1. [Post-setup steps](https://github.com/openflixr/Docs/wiki/Setup#post-setup-steps)
      * [Folder Mounting](https://github.com/openflixr/Docs/wiki/_new#mounting-folders)
      * [Application Config](https://github.com/openflixr/Docs/wiki/Applications#configuration)
