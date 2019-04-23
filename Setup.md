@@ -22,7 +22,7 @@
 
 ## Post-setup steps
 Once you have completed the setup, you will need to do the following:
-* [Mount your media folders](https://github.com/openflixr/Docs/wiki/_new#mounting-folders)
+* [Mount your media folders](https://github.com/openflixr/Docs/wiki/Media-Folders#mounting-folders)
 * [Configure applications](https://github.com/openflixr/Docs/wiki/Applications#configuration)
   * [Plex](https://github.com/openflixr/Docs/wiki/Applications#plex)
 
