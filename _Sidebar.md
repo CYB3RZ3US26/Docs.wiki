@@ -6,7 +6,7 @@
 **Getting Started**
   1. [Setup](https://github.com/openflixr/Docs/wiki/Setup#getting-set-up)
   1. [Post-setup steps](https://github.com/openflixr/Docs/wiki/Setup#post-setup-steps)
-     * [Folder Mounting](https://github.com/openflixr/Docs/wiki/_new#mounting-folders)
+     * [Folder Mounting](https://github.com/openflixr/Docs/wiki/Media-Folders#mounting-folders)
      * [Application Config](https://github.com/openflixr/Docs/wiki/Applications#configuration)
 
 **[Issues & Troubleshooting](https://github.com/openflixr/Docs/wiki/Issues-&-Troubleshooting)**
