@@ -60,6 +60,12 @@ If that fails for some reason
    ```
 Once jq is installed, run the setup again
 
+### I did all the above steps but when I run `sudo setupopenflixr` I get "Unsupported Ubuntu Version. This setup can only be run for OpenFLIXR running Ubuntu 18.04"
+Run the following then run the setup again:
+```bash
+sudo bash /opt/update/updates/openflixr/updateto29manual.sh
+```
+
 ### Log submitting
 If there are any issues with the script that cause it to error while running, it will let you know and ask to submit the logs for you or direct you to this section.
 
