@@ -33,18 +33,23 @@ Run the following and it should work again
 sudo chmod +x /usr/local/bin/setupopenflixr
 sudo chmod +x /usr/bin/setupopenflixr
 ```
+If you have already completed the first setup, then do the following:
+1. Run the setup
+2. Select "Configuration"
+3. Select "Various Fixes"
+This will add commands to the post-update script to make sure it doesn't happen again.
+
 ### Setup fails when it tries to configure Let's Encrypt
 This could be for a couple of reasons.  
 Make sure that
 * `{YOUR_DOMAIN}` and `www.{YOUR_DOMAIN}` are both A records pointing to your Public IP address
 * Ports 80 and 443 are forwarded to OpenFLIXR
 
-If they aren't, do that and then re-run the setup.
-If you had already done that, run the following to make sure the nginx web server can run
-```bash
-sudo nginx -t
-```
-If that fails for any reason, it will need to be fixed.
+Once you have made sure that is done, do the following (this assumes you have completed the first setup):
+1. Run the setup
+2. Select "Configuration"
+3. Select "Configure Let's Encrypt"
+If that fails for any reason, the setup will collect logs to help troubleshoot fixing the issue.
 
 ### I run the setup and get `jq: command not found`
 jq didn't get installed like it was supposed to. To fix this run
@@ -58,7 +63,7 @@ If that fails for some reason
    sudo apt-get -y update
    apt-get -y install jq
    ```
-Once jq is installed, run the setup again
+Once jq is installed, run the setup again.
 
 ### I get "Unsupported Ubuntu Version."... when I run `sudo setupopenflixr`
 If you are getting "Unsupported Ubuntu Version. This setup can only be run for OpenFLIXR running Ubuntu 18.04" when you run `sudo setupopenflixr`, make sure that you have followed the instructions above. If you have, then do the following:
