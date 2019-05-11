@@ -1,44 +1,49 @@
-| Application | URL | Config location |
-| ------ | ------ | ------ |
-| AutoSub | /autosub | TBC |
-| ComicReader | /plex | TBC |
-| Couchpotatoo | /couchpotato | /opt/CouchPotato/ |
-| Grav | / | TBC |
-| Home-Assistant | /hass | TBC |
-| Headphones | /headphones | /opt/headphones/ |
-| HTPC Manager| /htpc | /opt/HTPCManager/userdata/ |
-| Jackett | /jackett | /root/.config/Jackett/ |
-| LazyLibrarian | /librarian | /opt/LazyLibrarian/ |
-| Netdata | /netdata | TBC |
-| Lidarr | /lidarr | /home/openflixr/.config/Lidarr/ |
-| Monit | /monit | TBC |
-| Moped | / moped | TBC |
-| Mopidy | / mopidy | /root/.config/mopidy-mopify/ |
-| Mopify | / mopify | /root/.config/mopidy-mopify/ |
-| Mylar | /mylar | /opt/Mylar/ |
-| NZBget | /nzbget | TBC |
-| NXBHydra2 | /nzbhydra | /opt/nzbhydra2/data/ |
-| Ombi | /request | TBC |
-| OpenFLIXR Landing Page | /openflixr | TBC |
-| OpenFLIXR Wizard | /setup | /openflixr | /usr/share/nginx/html/setup/|
-| Pi-hole | /pihole | /etc/pihole/ |
-| Plex Media Server | /plex | /var/lib/plexmediaserver/Library/Application Support/Plex Media Server/ |
-| PlexRequestChannel | /plex | TBC |
-| Portainer | /portainer | TBC |
-| qBittorrent | /torrent | /root/.config/qBittorrent |
-| Radarr | /radarr | /root/.config/Radarr/ |
-| Rtail | /log | TBC |
-| SABnzbd | /sabnzbd | /home/openflixr/.sabnzbd/ |
-| SickChill | /sickrage | /opt/sickrage/ |
-| Sonarr | /sonarr | /root/.config/NzbDrone/ |
-| Spotweb | /spotweb | TBC |
-| Sub-Zero | /plex | TBC |
-| Syncthing | /syncthing | TBC |
-| Tautulli | /plexpy | /opt/plexpy/ |
-| Ubooquity | /comics | TBC |
-| Webmin | /webmin | TBC |
-| phpMyAdmin | /phpmyadmin | TBC |
-| WebTools | :33400 | TBC |
+Below you will find information for each application that is pre-installed with OpenFLIXR.  
+Paths provide in "URL" are relative to "http://openflixr" or "http://YOUR_DOMAIN" if you set up remote access.  
+"Direct Access" can only be used on your local network unless you forward your ports (not recommended).  
+If your network isn't set to recognize the "openflixr" hostname, use the Local IP address instead. 
+
+| Application | URL | Direct Access (Port) | Config location | Logs location |
+| ------ | ------ | ------ | ------ | ------ |
+| AutoSub | /autosub | | | |
+| ComicReader | /plex | | |
+| Couchpotato | /couchpotato | | /opt/CouchPotato/ | |
+| Grav | / | | | |
+| Home-Assistant | /hass | | | |
+| Headphones | /headphones | | /opt/headphones/ | |
+| HTPC Manager| /htpc | | /opt/HTPCManager/userdata/ | |
+| Jackett | /jackett | | /root/.config/Jackett/ | |
+| LazyLibrarian | /librarian | | /opt/LazyLibrarian/ | |
+| Netdata | /netdata | | | |
+| Lidarr | /lidarr | | /home/openflixr/.config/Lidarr/ | |
+| Monit | /monit | | | |
+| Moped | /moped | | | |
+| Mopidy | /mopidy | | /root/.config/mopidy-mopify/ | |
+| Mopify | /mopify | | /root/.config/mopidy-mopify/ | |
+| Mylar | /mylar | | /opt/Mylar/ | |
+| NZBget | /nzbget | | | |
+| NXBHydra2 | /nzbhydra | | /opt/nzbhydra2/data/ | |
+| Ombi | /request | | | |
+| OpenFLIXR Landing Page | /openflixr | | | |
+| OpenFLIXR Wizard | /setup | | /openflixr | /usr/share/nginx/html/setup/| |
+| Pi-hole | /pihole | | /etc/pihole/ | |
+| Plex Media Server | /plex | | /var/lib/plexmediaserver/Library/Application Support/Plex Media Server/ | |
+| PlexRequestChannel | /plex | | | |
+| Portainer | /portainer | | | |
+| qBittorrent | /torrent | | /root/.config/qBittorrent | |
+| Radarr | /radarr | | /root/.config/Radarr/ | |
+| Rtail | /log | | | |
+| SABnzbd | /sabnzbd | | /home/openflixr/.sabnzbd/ | |
+| SickChill | /sickrage | | /opt/sickrage/ | |
+| Sonarr | /sonarr | | /root/.config/NzbDrone/ | |
+| Spotweb | /spotweb | | | |
+| Sub-Zero | /plex | | | |
+| Syncthing | /syncthing | | | |
+| Tautulli | /plexpy | | /opt/plexpy/ | |
+| Ubooquity | /comics | | | |
+| Webmin | /webmin | | | |
+| phpMyAdmin | /phpmyadmin | | | |
+| WebTools | | 33400 | | |
 
 # Configuration
 While most of the configuration is handled by the setup script, there are still some things that need to be done manually. Any applications that have specific manual configurations that need to be done will be listed here.
