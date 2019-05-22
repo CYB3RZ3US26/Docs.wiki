@@ -48,7 +48,7 @@ Make sure that
 Once you have made sure that is done, do the following (this assumes you have completed the first setup):
 1. Run the setup
 2. Select "Configuration"
-3. Select "Configure Let's Encrypt"
+3. Select "Configure Access"
 If that fails for any reason, the setup will collect logs to help troubleshoot fixing the issue.
 
 ### I run the setup and get `jq: command not found`
