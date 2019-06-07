@@ -1,4 +1,3 @@
-Media Folders
 The following media folders are created for you and used by the various applications:
 
 | Folder | Recommended mounting |
