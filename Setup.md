@@ -10,9 +10,16 @@
    * For [KVM / unRAID](https://drive.google.com/open?id=1_g-PWanfQEXGDZanVoG0X8TcfgF3axOS)
    * For [Hyper-V](https://drive.google.com/open?id=1vtwGEDE2jZa-gptlEGLzFbQMDevyJyOb)
 1. Import it into your hypervisor
-1. Power on and let it sit there for ~15 minutes  
+1. Power on your VM
+1. In your terminal, whether through your VM console or SSH, run the following: 
+   ```bash
+   bash -c "$(curl -fsSL https://raw.githubusercontent.com/openflixr/Docs/master/wait_loop.sh)"
+   ```  
+   This will list any running processes during the initial startup process.
+1. Wait until the output says "OpenFLIXR is probably ready for the next step!"  
    **NOTE**: DO NOT get impatient and just skip ahead. **This has been known to cause issues.**
-1. Go to http://x.x.x.x/setup
+1. Go to http://x.x.x.x/setup  
+   **NOTE**: If you don't see the web-based terminal, **DO NOT** continue. Your system is not ready.
 1. Update OpenFLIXR by running `sudo updateopenflixr`
    * This can take a while, so be patient. 
    * It is normal to see "OpenFLIXR update is waiting for apt release..." for long periods of time with no indication of progress. Just wait.
