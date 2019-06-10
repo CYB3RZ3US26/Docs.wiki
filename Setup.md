@@ -3,7 +3,7 @@
    Default specs are 2vCPU, 3GB RAM and a 100GB disk. You can add more vCPU’s and RAM to your liking.
    For detailed hardware specs, [have a look here](http://www.openflixr.com/forum/discussion/81/hardware-specs-for-openflixr).
 ## Setup steps
-1. Install Virtualbox or use your own favorite hypervisor
+1. Install [VirtualBox](https://www.virtualbox.org/) or use your own favorite hypervisor
 1. Download OpenFLIXR VM image/disk
    * For [VirtualBox / VMWare](https://drive.google.com/open?id=1Ooac-HFcSID4vSSy5Mmtu1c5dSsnlXtQ)
    * For [Parallels Desktop](https://drive.google.com/open?id=1JV6vA0wuVoOzjinEpwbnJW3yPpKXnGoh)
