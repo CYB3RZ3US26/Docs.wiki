@@ -58,10 +58,10 @@ To access Jackett, go to http://x.x.x.x/jackett
 While you can configure your indexers through each individual application, it is recommended that you use Hydra for a few reasons:
 1) It makes the management of your indexers be all in one place!
 2) It gives stats!
-3) All the applications should already be looking at Hydra for searching indexers. (If you find anything that is not or is incorrect, please let us know.
+3) All the applications should already be looking at Hydra for searching indexers. (If you find anything that is not or is incorrect, please let us know.)
 
 To access Hydra, go to http://x.x.x.x/nzbhydra/  
 You can then configure your NZB Indexers and Torrent sites configured in Jackett.
 
 # Issues & Troubleshooting
-TBC
+If you are having trouble with a particular application, start with that application's support site when looking for information on how to fix the issue.
