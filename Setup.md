@@ -33,6 +33,7 @@
 Once you have completed the setup, you will need to do the following:
 * [Mount your media folders](https://github.com/openflixr/Docs/wiki/Media-Folders#mounting-folders)
 * [Configure applications](https://github.com/openflixr/Docs/wiki/Applications#configuration)
+  * **IMPORTANT NOTE:** Many applications have the option to turn on SSL. **DO NOT** enable SSL in any application unless you know what you are doing. Enabling SSL in an application can cause it to become inaccessible.
   * [Plex](https://github.com/openflixr/Docs/wiki/Applications#plex)
 
 # Issues & Troubleshooting
