@@ -3,6 +3,7 @@
    Default specs are 2vCPU, 3GB RAM and a 100GB disk. You can add more vCPU’s and RAM to your liking.
    For detailed hardware specs, [have a look here](http://www.openflixr.com/forum/discussion/81/hardware-specs-for-openflixr).
 ## Setup steps
+**NOTE**: Read all of these steps and any associated information before starting...
 1. Install [VirtualBox](https://www.virtualbox.org/) or use your own favorite hypervisor
 1. Download OpenFLIXR VM image/disk
    * For [VirtualBox / VMWare](https://drive.google.com/open?id=1Ooac-HFcSID4vSSy5Mmtu1c5dSsnlXtQ)
@@ -15,9 +16,10 @@
    ```bash
    bash -c "$(curl -fsSL https://raw.githubusercontent.com/openflixr/Docs/master/wait_loop.sh)"
    ```  
-   This will list any running processes during the initial startup process.
+   This will list the count of any running processes during the initial startup process.
 1. Wait until the output says "OpenFLIXR is probably ready for the next step!"  
    **NOTE**: DO NOT get impatient and just skip ahead. **This has been known to cause issues.**
+   * If any of the counts don't reach 0 and don't change for X minutes, it will suggest rebooting. You may continue to wait but if you do choose to reboot, run the command from the last step again. Repeat as needed.
 1. Go to http://x.x.x.x/setup  
    **NOTE**: If you don't see the web-based terminal, **DO NOT** continue. Your system is not ready.
 1. Update OpenFLIXR by running `sudo updateopenflixr`
