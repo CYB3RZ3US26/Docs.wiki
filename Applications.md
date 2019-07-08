@@ -23,7 +23,7 @@ If your network isn't set to recognize the "openflixr" hostname, use the Local I
 | Mylar | /mylar | | /opt/Mylar/ | |
 | NZBget | /nzbget | | | |
 | NXBHydra2 | /nzbhydra | | /opt/nzbhydra2/data/ | |
-| Ombi | /request | | | |
+| Ombi | /request | | /opt/Ombi/*.db | /opt/Ombi/Logs/ |
 | OpenFLIXR Landing Page | /openflixr | | | |
 | OpenFLIXR Wizard | /setup | | /openflixr | /usr/share/nginx/html/setup/| |
 | Pi-hole | /pihole | | /etc/pihole/ | |
