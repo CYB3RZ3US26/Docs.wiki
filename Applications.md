@@ -48,7 +48,13 @@ If your network isn't set to recognize the "openflixr" hostname, use the Local I
 # Configuration
 While most of the configuration is handled by the setup script, there are still some things that need to be done manually. Any applications that have specific manual configurations that need to be done will be listed here.
 ## Plex
-To claim and configure Plex, go to http://x.x.x.x:32400/web/ and Plex will guide you through the rest!
+To claim and configure Plex, go to `http://x.x.x.x:32400/web/` and Plex will guide you through the rest!
+
+Make sure you use the **:port** notation for the first access! E.g.
+```
+http://192.168.0.100:32400/web/
+```
+After that is complete, you'll be able to access Plex via http://openflixr/web/
 
 ## Jackett
 Jackett is a proxy for torrent searching. Configure your torrent sites there, then add the Torznab feed Jackett provides for each to Hydra.  
