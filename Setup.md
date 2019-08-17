@@ -14,18 +14,19 @@
 1. Power on your VM
 1. In your terminal, whether through your VM console or SSH, run the following: 
    ```bash
-   bash -c "$(curl -fsSL https://raw.githubusercontent.com/openflixr/Docs/master/wait_loop.sh)"
+   bash -c "$(curl -fsSL https://raw.githubusercontent.com/openflixr/Docs/master/precheck.sh)"
    ```  
    This will list the count of any running processes during the initial startup process.
 1. Wait until the output says "OpenFLIXR is probably ready for the next step!"  
    **NOTE**: DO NOT get impatient and just skip ahead. **This has been known to cause issues.**
    * If any of the counts don't reach 0 and don't change for X minutes, it will suggest rebooting. You may continue to wait but if you do choose to reboot, run the command from the last step again. Repeat as needed.
-1. Go to http://x.x.x.x/setup  
-   **NOTE**: If you don't see the web-based terminal, **DO NOT** continue. Your system is not ready.
+1. Reboot by running `sudo reboot`
 1. Update OpenFLIXR by running `sudo updateopenflixr`
    * This can take a while, so be patient. 
    * It is normal to see "OpenFLIXR update is waiting for apt release..." for long periods of time with no indication of progress. Just wait.
-1. Once completed, start the setup by running `sudo setupopenflixr`
+1. Go to http://x.x.x.x/setup  
+   **NOTE**: If you don't see the web-based terminal, **DO NOT** continue. Your system is not ready.
+1. Start the setup by running `sudo setupopenflixr`
    * This script will walk you through steps to get you mostly up-and-running.
    *  ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/openflixr/OpenFLIXR2.SetupScript/master.svg)  
       If you completed the "Update OpenFLIXIR" step before the above latest commit your setup may be out of date. If it doesn't prompt you to update, run `sudo setupopenflixr -u`
