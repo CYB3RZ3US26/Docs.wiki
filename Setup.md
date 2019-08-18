@@ -19,7 +19,7 @@
    This will list the count of any running processes during the initial startup process.
 1. Wait until the output says "OpenFLIXR is probably ready for the next step!"  
    **NOTE**: DO NOT get impatient and just skip ahead. **This has been known to cause issues.**
-   * If any of the counts don't reach 0 and don't change for X minutes, it will suggest rebooting. You may continue to wait but if you do choose to reboot, run the command from the last step again. Repeat as needed.
+   * If any of the counts don't reach 0 and don't change for X minutes, it will suggest rebooting. You may continue to wait but if you do choose to reboot, the command from the last step will run again automatically on next login until it successfully passes.
 1. Reboot by running `sudo reboot`
 1. Update OpenFLIXR by running `sudo updateopenflixr`
    * This can take a while, so be patient. 
