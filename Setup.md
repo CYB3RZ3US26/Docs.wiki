@@ -3,6 +3,15 @@
    Default specs are 2vCPU, 3GB RAM and a 100GB disk. You can add more vCPU’s and RAM to your liking.
    For detailed hardware specs, [have a look here](http://www.openflixr.com/forum/discussion/81/hardware-specs-for-openflixr).
 ## Setup steps
+
+***
+**VERY VERY IMPORTANT:**
+Prior instructions for the first-time setup did not provide a consistent upgrade process.
+The following steps are updated for a version of the scripts and first-time install that are in testing; doing these steps before they are live will likely result in failure. If you want to test the new steps, please join the [OpenFLIXR Discord Server](https://discord.gg/PcCErTQ) and view this message: [https://discordapp.com/channels/505749119802015756/505749120271646734/613524454659850242](https://discordapp.com/channels/505749119802015756/505749120271646734/613524454659850242)
+
+It is expected that the new version of the scripts and first-time install will be made live some time on August 23, 2019.
+***
+
 **NOTE**: Read all of these steps and any associated information before starting...
 1. Install [VirtualBox](https://www.virtualbox.org/) or use your own favorite hypervisor
 1. Download OpenFLIXR VM image/disk
@@ -16,15 +25,22 @@
    ```bash
    bash -c "$(curl -fsSL https://raw.githubusercontent.com/openflixr/Docs/master/precheck.sh)"
    ```  
-   This will list the count of any running processes during the initial startup process.
-1. Wait until the output says "OpenFLIXR is probably ready for the next step!"  
-   **NOTE**: DO NOT get impatient and just skip ahead. **This has been known to cause issues.**
-   * If any of the counts don't reach 0 and don't change for X minutes, it will suggest rebooting. You may continue to wait but if you do choose to reboot, the command from the last step will run again automatically on next login until it successfully passes.
-1. Reboot by running `sudo reboot`
-1. Update OpenFLIXR by running `sudo updateopenflixr`
-   * This can take a while, so be patient. 
-   * It is normal to see "OpenFLIXR update is waiting for apt release..." for long periods of time with no indication of progress. Just wait.
-1. Go to http://x.x.x.x/setup  
+   This will:
+   * Make sure the  system has been running for 10 minutes
+   * List the count of any running processes during the initial startup process and wait for the counts to all hit 0
+   * Do some fixes
+   * Do some basic DNS checking
+   * Prepare for upgrade
+   * Run the Upgrade
+   * Do final fixes and clean-ups
+
+   **IMPORTANT NOTES**
+   1. Only certain parts of the script can be safely exited out of while running. These are the Uptime wait and Process check wait. If the script gets interrupted during anything else, you will need to start over.
+   1. You may see some warnings or errors on-screen or in logs. In most cases these are handled gracefully and needed for the script to detect what it needs to fix. Unless the script stops with an ERROR or FATAL message, it should be fine.
+   1. DO NOT get impatient. At times it will look like nothing is happening, especially when the upgrade process begins, but it is working. **Just wait.** In my testing this process from start to finish takes about 1 - 1.5 hours, but your time may differ depending on your system specs. **Just wait.** Go watch a movie, play a game, spend time with your family, whatever you need to do to keep yourself from being impatient.
+   1. Your system will reboot automatically once the upgrade process is complete. Log in again and it should run the precheck script again automatically for you to do some final checks.
+   1. Once completed, you will see a banner that says "OpenFLIXR should now be ready for use!!". Only then should you continue to the next step.
+1. Go to http://x.x.x.x/setup where you should see the web-based terminal   
    **NOTE**: If you don't see the web-based terminal, **DO NOT** continue. Your system is not ready.
 1. Start the setup by running `sudo setupopenflixr`
    * This script will walk you through steps to get you mostly up-and-running.
