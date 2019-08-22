@@ -7,7 +7,7 @@
 ***
 **VERY VERY IMPORTANT:**
 Prior instructions for the first-time setup did not provide a consistent upgrade process.
-The following steps are updated for a version of the scripts and first-time install that are in testing; doing these steps before they are live will likely result in failure. If you want to test the new steps, please join the [OpenFLIXR Discord Server](https://discord.gg/PcCErTQ) and view this message: [https://discordapp.com/channels/505749119802015756/505749120271646734/613524454659850242](https://discordapp.com/channels/505749119802015756/505749120271646734/613524454659850242)
+The following steps are updated for a version of the scripts and first-time install that are in testing; doing these steps before they are live **WILL** result in failure. If you want to test the new steps, please join the [OpenFLIXR Discord Server](https://discord.gg/PcCErTQ) and view this message: [https://discordapp.com/channels/505749119802015756/505749120271646734/613524454659850242](https://discordapp.com/channels/505749119802015756/505749120271646734/613524454659850242)
 
 It is expected that the new version of the scripts and first-time install will be made live some time on August 23, 2019.
 ***
@@ -23,7 +23,7 @@ It is expected that the new version of the scripts and first-time install will b
 1. Power on your VM
 1. In your terminal, whether through your VM console or SSH, run the following: 
    ```bash
-   bash -c "$(curl -fsSL https://raw.githubusercontent.com/openflixr/Docs/master/precheck.sh)"
+   bash -c "$(curl -fsSL https://raw.githubusercontent.com/openflixr/OpenFLIXR2.FirstRun/master/run_me.sh)"
    ```  
    This will:
    * Make sure the  system has been running for 10 minutes
