@@ -12,7 +12,8 @@
    * For [Hyper-V](https://drive.google.com/open?id=1vtwGEDE2jZa-gptlEGLzFbQMDevyJyOb)
 1. Import it into your hypervisor
 1. Power on your VM
-1. In your terminal, whether through your VM console or SSH, run the following: 
+1. Connect to OpenFLIXR via either your VM console or SSH (default username & password is `openflixr`)
+1. Once connected, run the following in the OpenFLIXR terminal: 
    ```bash
    bash -c "$(curl -fsSL https://raw.githubusercontent.com/openflixr/OpenFLIXR2.FirstRun/master/run_me.sh)"
    ```  
