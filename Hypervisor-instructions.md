@@ -6,10 +6,10 @@ NOT COMPLETE
 1. Upload it to your Proxmox server
    * Using SCP, SSH, etc. to your home directory (Recommended)
    * Via web interface
-        1. Changing the file to .iso
+        1. Rename the file to OpenFLIXR_2.0_VMware_VirtualBox.iso
         3. Upload the file
-        1. Move the file to your home directory `mv /path/to/iso OpenFLIXR_2.0_VMware_VirtualBox.ova`
 1. Connect to Proxmox via SSH
+1. If you uploaded the file as an ISO, run `mv /var/lib/vz/template/iso/OpenFLIXR_2.0_VMware_VirtualBox.iso OpenFLIXR_2.0_VMware_VirtualBox.ova`
 1. Run `tar - OpenFLIXR_2.0_VMware_VirtualBox.ova`
 1. Run `qm importovf $(($(qm list | tail -1 | awk '{print $1}')+1)) OpenFLIXR_2.0_VMware_VirtualBox.ovf local-lvm`
 1. Consider changing the CPU and Memory settings via the web interface  
