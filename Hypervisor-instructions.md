@@ -1,0 +1,22 @@
+# Proxmox
+***
+NOT COMPLETE
+***
+1. Download the VirtualBox / VMWare file
+1. Upload it to your Proxmox server
+   * Using SCP, SSH, etc. to your home directory (Recommended)
+   * Via web interface
+        1. Changing the file to .iso
+        3. Upload the file
+        1. Move the file to your home directory `mv /path/to/iso OpenFLIXR_2.0_VMware_VirtualBox.ova`
+1. Connect to Proxmox via SSH
+1. Run `tar - OpenFLIXR_2.0_VMware_VirtualBox.ova`
+1. Run `qm importovf $(($(qm list | tail -1 | awk '{print $1}')+1)) OpenFLIXR_2.0_VMware_VirtualBox.ovf local-lvm`
+1. Consider changing the CPU and Memory settings via the web interface  
+   I set mine to 1 socket, 6 cores with 6144MBs of memory.
+1. In the web interface, click on OpenFLIXR and select "Hardware"
+1. Change "SCSI Controller" to "VirtIO SCSI"
+1. Detach the Hard Disk and detach it
+1. Click the unattached hard disk and attach it
+1. Add a network interface
+1. Start via the web interface or by running `qm start $(qm list | grep "OpenFLIXR" | awk '{print $1}')`
