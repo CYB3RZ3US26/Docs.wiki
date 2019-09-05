@@ -20,3 +20,5 @@ NOT COMPLETE
 1. Click the unattached hard disk and attach it
 1. Add a network interface
 1. Start via the web interface or by running `qm start $(qm list | grep "OpenFLIXR" | awk '{print $1}')`
+1. Go to the console and you should see the OpenFLIXR banner with login prompt after a few minutes.
+1. Return to the Setup Instructions and continue after "Power on your VM"
