@@ -6,11 +6,11 @@
 **NOTE**: Read all of these steps and any associated information before starting...
 1. Install [VirtualBox](https://www.virtualbox.org/) or use your own favorite hypervisor
 1. Download OpenFLIXR VM image/disk
-   * For [VirtualBox / VMWare](https://drive.google.com/open?id=1Ooac-HFcSID4vSSy5Mmtu1c5dSsnlXtQ) (And Proxmox - See Proxmox instructions [here](https://github.com/openflixr/Docs/wiki/Hypervisor-instructions#proxmox))
+   * For [VirtualBox / VMWare](https://drive.google.com/open?id=1Ooac-HFcSID4vSSy5Mmtu1c5dSsnlXtQ) (And Proxmox)
    * For [Parallels Desktop](https://drive.google.com/open?id=1JV6vA0wuVoOzjinEpwbnJW3yPpKXnGoh)
    * For [KVM / unRAID](https://drive.google.com/open?id=1_g-PWanfQEXGDZanVoG0X8TcfgF3axOS)
    * For [Hyper-V](https://drive.google.com/open?id=1vtwGEDE2jZa-gptlEGLzFbQMDevyJyOb)
-1. Import it into your hypervisor
+1. Import it into your hypervisor (See Proxmox instructions [here](https://github.com/openflixr/Docs/wiki/Hypervisor-instructions#proxmox))
 1. Power on your VM
 1. Connect to OpenFLIXR via either your VM console or SSH (default username & password is `openflixr`)
 1. Once connected, run the following in the OpenFLIXR terminal: 
