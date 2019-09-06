@@ -16,8 +16,8 @@ NOT COMPLETE
    I set mine to 1 socket, 6 cores with 6144MBs of memory.
 1. In the web interface, click on OpenFLIXR and select "Hardware"
 1. Detach the Hard Disk and detach it
-1. Click the unattached hard disk and attach it
-1. Change "SCSI Controller" to "VirtIO SCSI"
+1. Click the unattached hard disk and edit it
+1. Change "SCSI Controller" to "VirtIO SCSI" and save
 1. Add a network interface
 1. Start via the web interface or by running `qm start $(qm list | grep "OpenFLIXR" | awk '{print $1}')`
 1. Go to the console and you should see the OpenFLIXR banner with login prompt after a few minutes.
