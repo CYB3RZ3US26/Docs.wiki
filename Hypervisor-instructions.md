@@ -13,7 +13,7 @@
    I set mine to 1 socket, 6 cores with 6144MBs of memory.
 1. In the web interface, click on OpenFLIXR
 1. Select "Hardware"
-1. Detach the Hard Disk and detach it
+1. Select the Hard Disk and detach it
 1. Click the unattached hard disk and edit it
 1. Change "SCSI Controller" to "VirtIO SCSI" and save
 1. Add a network interface
