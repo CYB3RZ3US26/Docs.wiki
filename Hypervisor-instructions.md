@@ -1,7 +1,4 @@
 # Proxmox
-***
-NOT COMPLETE
-***
 1. Download the VirtualBox / VMWare file
 1. Upload it to your Proxmox server
    * Using SCP, SSH, etc. to your home directory (Recommended)
