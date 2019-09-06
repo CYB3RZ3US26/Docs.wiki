@@ -11,7 +11,7 @@ NOT COMPLETE
 1. Connect to Proxmox via SSH
 1. If you uploaded the file as an ISO, run `mv /var/lib/vz/template/iso/OpenFLIXR_2.0_VMware_VirtualBox.iso OpenFLIXR_2.0_VMware_VirtualBox.ova`
 1. Run `tar -xvf OpenFLIXR_2.0_VMware_VirtualBox.ova`
-1. Run `qm importovf $(($(qm list | tail -1 | awk '{print $1}')+1)) OpenFLIXR_2.0_VMware_VirtualBox.ovf local-lvm`
+1. Run `qm importovf $(($(pvesh get /cluster/resources --type vm --noborder | tail -1 | awk '{print $1}' | awk -F'/' '{print $2}')+1)) OpenFLIXR_2.0_VMware_VirtualBox.ovf local-lvm`
 1. Consider changing the CPU and Memory settings via the web interface  
    I set mine to 1 socket, 6 cores with 6144MBs of memory.
 1. In the web interface, click on OpenFLIXR and select "Hardware"
