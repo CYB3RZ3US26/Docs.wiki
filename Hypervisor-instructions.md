@@ -7,11 +7,11 @@
         3. Upload the file as you would any other ISO
 1. Connect to Proxmox via SSH
 1. Continue with one of the options below
-## Automated setup
+## Automated import and setup
 Note that while I have accounted for much in Proxmox (clusters, multiple network interfaces, etc.), due to the many different configurations options that are possible with Proxmox this may not work properly for you depending on your setup.
 
 See the [run_openflixr_vm.sh script](https://github.com/openflixr/Docs/wiki/run_openflixr_vm.sh-script) page for information and how to run it.
-## Manual setup
+## Manual import
 1. If you uploaded the file as an ISO, run `mv /var/lib/vz/template/iso/OpenFLIXR_2.0_VMware_VirtualBox.iso OpenFLIXR_2.0_VMware_VirtualBox.ova`
 1. Run `tar -xvf OpenFLIXR_2.0_VMware_VirtualBox.ova`
 1. Run `qm importovf $(pvesh get /cluster/nextid) OpenFLIXR_2.0_VMware_VirtualBox.ovf local-lvm`
@@ -32,7 +32,7 @@ See the [run_openflixr_vm.sh script](https://github.com/openflixr/Docs/wiki/run_
 1. Download the VirtualBox / VMWare file
 1. Upload it to your host running VirtualBox
 1. Continue with **Automated setup** below
-## Automated setup
+## Automated import and setup
 See the [run_openflixr_vm.sh script](https://github.com/openflixr/Docs/wiki/run_openflixr_vm.sh-script) page for information and how to run it.
 
 # Issues & Troubleshooting
