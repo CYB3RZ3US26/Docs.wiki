@@ -11,7 +11,9 @@
    * For [Parallels Desktop](https://drive.google.com/open?id=1JV6vA0wuVoOzjinEpwbnJW3yPpKXnGoh)
    * For [KVM / unRAID](https://drive.google.com/open?id=1_g-PWanfQEXGDZanVoG0X8TcfgF3axOS)
    * For [Hyper-V](https://drive.google.com/open?id=1vtwGEDE2jZa-gptlEGLzFbQMDevyJyOb)
-1. Import it into your hypervisor (See Proxmox instructions [here](https://github.com/openflixr/Docs/wiki/Hypervisor-instructions#proxmox))
+1. Import it into your hypervisor
+   * Running Proxmox? Find instructions and import options [here](https://github.com/openflixr/Docs/wiki/Hypervisor-instructions#proxmox)
+   * If you are running VirtualBox on Ubuntu 18.04 host, see [this page](https://github.com/openflixr/Docs/wiki/Hypervisor-instructions#virtualbox-on-ubuntu-1804-host) for an automated option. Otherwise, import manually and continue.
 1. Power on your VM
 1. Connect to OpenFLIXR via either your VM console or SSH (default username & password is `openflixr`)
 1. Once connected, run the following in the OpenFLIXR terminal: 
