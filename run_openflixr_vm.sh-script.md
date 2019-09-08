@@ -28,7 +28,7 @@ What this script does:
 What this script doesn't do:
 * Give you constant indication that it is running   
    This was built as a test script but it is being released to hopefully make it easier for people to spin up the VM on supported platforms. 
-   From the time that you see `Running 'run_me.sh' from master...` output will be infrequent but it is still running, especially when you see `Waiting on status changes...`
+   From the time that you see `Running 'run_me.sh' from master...` output will be infrequent but it is still running, especially when you see `Waiting on status changes...`   
    The full process can take 2+ hours, **so just be patient**
 * Run the `setupopenflixr` script for configuring
 
