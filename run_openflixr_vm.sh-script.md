@@ -24,11 +24,13 @@ What this script does:
   * OpenFLIXR to be ready
   * How long it took for everything and tests to run, if you provided `-t`
 
-Run this on a supported host using:
+Run this on a supported platform using:
 ```bash
 wget https://raw.githubusercontent.com/openflixr/OpenFLIXR2.FirstRun/master/run_openflixr_vm.sh -O run_openflixr_vm.sh
 bash run_openflixr_vm.sh
 ```
+Once completed, return to [Setup/Configure](https://github.com/openflixr/Docs/wiki/Setup#setupconfigure) and continue from there.
+
 To see usage information, run:
 ```bash
 bash run_openflixr_vm.sh -h
