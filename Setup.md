@@ -4,6 +4,7 @@
    For detailed hardware specs, [have a look here](http://www.openflixr.com/forum/discussion/81/hardware-specs-for-openflixr).
 ## Setup steps
 **NOTE**: Read all of these steps and any associated information before starting...
+### First Run
 1. Install [VirtualBox](https://www.virtualbox.org/) or use your own favorite hypervisor
 1. Download OpenFLIXR VM image/disk
    * For [VirtualBox / VMWare](https://drive.google.com/open?id=1Ooac-HFcSID4vSSy5Mmtu1c5dSsnlXtQ) (And Proxmox)
@@ -35,7 +36,9 @@
    1. Your system will reboot automatically as needed. Log in again and it should run the script again automatically for you and continue with the next steps of the process.
    1. Once completed, you will see a banner that says "OpenFLIXR should now be ready for use!!". Only then should you continue to the next step.
 1. Go to http://x.x.x.x/setup where you should see the web-based terminal   
-   **NOTE**: If you don't see the web-based terminal, **DO NOT** continue. Your system is not ready.
+   1. If you don't see the web-based terminal, **DO NOT** continue. Your system is not ready.
+   1. If you do see the web-based terminal, continue through **Setup/Configure** below
+### Setup/Configure
 1. Start the setup by running `sudo setupopenflixr`
    * This script will walk you through steps to get you mostly up-and-running.
    *  ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/openflixr/OpenFLIXR2.SetupScript/master.svg)  
