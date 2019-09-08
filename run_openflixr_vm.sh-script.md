@@ -7,6 +7,7 @@ Currently supported hypervisors are:
 What this script does:
 * Looks for a supported OVA file in the home directory or in `OpenFLIXR/`
   * If the OVA file is in the home directory, it will move it to `OpenFLIXR/`
+  * If the OVA file doesn't exist, it will attempt to download it for you!
 * Detects if you are running a supported hypervisor
 * Checks for an existing VM
   * If one is found, it will use it for following processes
@@ -23,6 +24,13 @@ What this script does:
 * Will tell you how long it for:
   * OpenFLIXR to be ready
   * How long it took for everything and tests to run, if you provided `-t`
+
+What this script doesn't do:
+* Give you constant indication that it is running   
+   This was built as a test script but it is being released to hopefully make it easier for people to spin up the VM on supported platforms. 
+   From the time that you see `Running 'run_me.sh' from master...` output will be infrequent but it is still running, especially when you see `Waiting on status changes...`
+   The full process can take 2+ hours, **so just be patient**
+* Run the `setupopenflixr` script for configuring
 
 Run this on a supported platform using:
 ```bash
