@@ -1,4 +1,4 @@
-This main purpose of this script is for testing but it can also be used to automate the first setup of the OpenFLIXR VM on supported hypervisors.
+This main purpose of this script is for testing but it can also be used to automate the first setup of the OpenFLIXR VM on supported hypervisors. This will take care of importing the OVA, plus run through the [First Run](https://github.com/openflixr/Docs/wiki/Setup#first-run) and [Setup/Configure](https://github.com/openflixr/Docs/wiki/Setup#setupconfigure) steps found on the [Getting Setup](https://github.com/openflixr/Docs/wiki/Setup#setup-steps) page.
 
 Currently supported hypervisors are:
 * [Proxmox](https://github.com/openflixr/Docs/wiki/Hypervisor-instructions#proxmox)
