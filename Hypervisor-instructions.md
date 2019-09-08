@@ -1,4 +1,10 @@
 # Proxmox
+
+## Automated import and setup
+Note that while I have accounted for much in Proxmox (clusters, multiple network interfaces, etc.), due to the many different configurations options that are possible with Proxmox this may not work properly for you depending on your setup.
+
+See the [run_openflixr_vm.sh script](https://github.com/openflixr/Docs/wiki/run_openflixr_vm.sh-script) page for information and how to run it.
+## Manual import
 1. Download the VirtualBox / VMWare file
 1. Upload it to your Proxmox server
    * Using SCP, SSH, etc. to your home directory (Recommended)
@@ -6,12 +12,6 @@
         1. Rename the file to OpenFLIXR_2.0_VMware_VirtualBox.iso
         3. Upload the file as you would any other ISO
 1. Connect to Proxmox via SSH
-1. Continue with one of the options below
-## Automated import and setup
-Note that while I have accounted for much in Proxmox (clusters, multiple network interfaces, etc.), due to the many different configurations options that are possible with Proxmox this may not work properly for you depending on your setup.
-
-See the [run_openflixr_vm.sh script](https://github.com/openflixr/Docs/wiki/run_openflixr_vm.sh-script) page for information and how to run it.
-## Manual import
 1. If you uploaded the file as an ISO, run `mv /var/lib/vz/template/iso/OpenFLIXR_2.0_VMware_VirtualBox.iso OpenFLIXR_2.0_VMware_VirtualBox.ova`
 1. Run `tar -xvf OpenFLIXR_2.0_VMware_VirtualBox.ova`
 1. Run `qm importovf $(pvesh get /cluster/nextid) OpenFLIXR_2.0_VMware_VirtualBox.ovf local-lvm`
@@ -29,11 +29,10 @@ See the [run_openflixr_vm.sh script](https://github.com/openflixr/Docs/wiki/run_
 1. Return to the Setup Instructions and continue after "Power on your VM"
 
 # VirtualBox on Ubuntu 18.04 host
-1. Download the VirtualBox / VMWare file
-1. Upload it to your host running VirtualBox
-1. Continue with **Automated setup** below
 ## Automated import and setup
 See the [run_openflixr_vm.sh script](https://github.com/openflixr/Docs/wiki/run_openflixr_vm.sh-script) page for information and how to run it.
+## Manual import and setup
+Return to the [setup instructions](https://github.com/openflixr/Docs/wiki/Setup#setup-steps) and follow those.
 
 # Issues & Troubleshooting
 If you run into any issues, please report them to MattyLightCU on the Discord (preferably via the OpenFLIXR support channel, but DMs are welcome too).
