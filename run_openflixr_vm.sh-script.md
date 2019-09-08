@@ -1,3 +1,4 @@
+# Information
 This main purpose of this script is for testing but it can also be used to automate the first setup of the OpenFLIXR VM on supported hypervisors. This will take care of importing the OVA, plus run through the [First Run](https://github.com/openflixr/Docs/wiki/Setup#first-run) and [Setup/Configure](https://github.com/openflixr/Docs/wiki/Setup#setupconfigure) steps found on the [Getting Setup](https://github.com/openflixr/Docs/wiki/Setup#setup-steps) page.
 
 Currently supported hypervisors are:
@@ -32,6 +33,7 @@ What this script doesn't do:
    The full process can take 2+ hours, **so just be patient**
 * Run the `setupopenflixr` script for configuring
 
+# How to run
 Run this on a supported platform using:
 ```bash
 wget https://raw.githubusercontent.com/openflixr/OpenFLIXR2.FirstRun/master/run_openflixr_vm.sh -O run_openflixr_vm.sh
