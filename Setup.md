@@ -32,7 +32,7 @@
    * Do final fixes and clean-ups
 
    **IMPORTANT NOTES**
-   1. Once you start, don't interrupt the process. Fortunately, running in a Screen session will allow you to disconnect and keep the process running, so no need to worry if you lose connection to you OF VM! As long as the VM stays on and connected to the internet, everything should be fine.
+   1. Once you start, don't interrupt the process. Fortunately, once the process hits "Putting some fixes in place..." it will be running in a Screen session. This will allow you to disconnect and keep the process running, so no need to worry if you lose connection to you OF VM! As long as the VM stays on and connected to the internet, everything should be fine.
    1. You may see some warnings or errors on-screen or in logs. In most cases, these are handled gracefully and needed for the script to detect what it needs to fix. Unless the script stops with an ERROR or FATAL message, it should be fine.
    1. DO NOT get impatient. At times it will look like nothing is happening, especially when the upgrade process begins, but it is working. **Just wait.** In my testing, this process from start to finish takes about 1.5 hours to 4 hours, but your time may differ depending on your system specs. **Just wait.** Go watch a movie, play a game, spend time with your family, whatever you need to do to keep yourself from being impatient.
    1. Your system will reboot automatically as needed. Log in again and it should run the script again automatically for you and continue with the next steps of the process.
