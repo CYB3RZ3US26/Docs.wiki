@@ -23,7 +23,7 @@
    ```  
    This will:
    * Get everything set up and ready for the upgrade process, then start it.
-   * Run the process in a Screen session. This means that you can disconnect and it will keep running!
+   * Run the process in a Screen session from the time that it starts the DNS checks. This means that once the DNS checks start you can disconnect and it will keep running! However, you will need to log in again after each reboot to continue the process.
    * Make sure the system has been running for 10 minutes.
    * Make sure the system isn't running any processes that need to finish and will wait for them all to be finished before moving on.
    * Do some fixes
