@@ -3,6 +3,9 @@
 ## Automated import and setup
 Note that while I have accounted for much in Proxmox (clusters, multiple network interfaces, etc.), due to the many different configurations options that are possible with Proxmox this may not work properly for you depending on your setup.
 
+***
+**WARNING:** This is still very much a WIP. It is recommended to skip this and do the manual import for now unless you are helping with testing.
+***
 See the [run_openflixr_vm.sh script](https://github.com/openflixr/Docs/wiki/run_openflixr_vm.sh-script) page for information and how to run it.
 ## Manual import
 1. Download the VirtualBox / VMWare file
