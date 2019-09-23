@@ -1,5 +1,5 @@
 # General
-OpenFLIXR is a "managed" system that comes with a weekly updater that runs every week at 2 AM on Saturday for the timezone you have set. You can also run the updater script manually by running `sudo updateopenflixr` in your preferred terminal.
+OpenFLIXR is a "managed" system that comes with a weekly updater that runs every week at 2 AM on Saturday for the timezone you have set. You can also run the updater script manually by running `sudo bash /opt/openflixr/updateof` in your preferred terminal.
 
 The updater supports custom commands and scripts that get run at the end of the update process and allows for the adding to this process. By default, you have to edit and maintain `/opt/openflixr/userscript.sh` yourself. However, as of September 23, 2019, an easier process has been added using the `setupopenflixr` script; details can be found below.
 
@@ -55,4 +55,8 @@ sudo bash ~/.openflixr/userscripts.sh
 - Run the updater's userscript file, which will also run the above
 ```bash
 sudo bash /opt/openflixr/userscript.sh
+```
+- Run the weekly update script, which will also run the all of the above
+```bash
+sudo bash /opt/openflixr/updateof
 ```
