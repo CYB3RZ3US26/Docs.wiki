@@ -19,8 +19,8 @@ Note that `~/.openflixr/userscripts.sh` or `~/.openflixr/userscripts/nginx.sh` w
 
 If at any point you need to make sure the permissions are correct, you can run run the initializing steps above or `setupopenflixr -f permissions`.
 
-# Nginx
-A good example of this is if you want to add additional applications and access them through the reverse proxy. You can do this by adding a `.block` file to the directory `~/.openflixr/userscripts/.nginx/`. The `nginx.sh` will find these block files and then have them added to the openflixr reverse proxy.
+# Nginx Example
+A good example of this is if you want to add additional applications and access them through the reverse proxy. You can do this by adding a `.block` file to the directory `~/.openflixr/userscripts/.nginx/`. The `20_nginx.sh` will find these block files and then have them added to the openflixr reverse proxy each time that the updater runs.
 
 ## Example block
 This file would be located at `~/.openflixr/userscripts/.nginx/airsonic.block`
@@ -37,6 +37,9 @@ location /airsonic {
 }
    
 ```
+
+# Other examples
+You can see another example of how this works by looking at `/opt/OpenFLIXR2.SetupScript/.scripts/userscript.sh`. This is a script maintained by `setupopenflixr` for various fixes that need to be in place, especially for updating Ubooquity properly.
 
 # Running manually
 If at any point you want to run these manually without running the updater, you can run either of the following commands depending on your needs:
