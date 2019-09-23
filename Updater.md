@@ -50,7 +50,7 @@ You can see another example of how this works by looking at `/opt/OpenFLIXR2.Set
 If at any point you want to run these manually without running the updater, you can run either of the following commands depending on your needs:
 - Run only the local custom scripts 
 ```bash
-sudo bash ~/.openflixr/userscripts.sh
+sudo bash ~/.openflixr/userscript.sh
 ```
 - Run the updater's userscript file, which will also run the above
 ```bash
