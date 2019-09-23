@@ -3,9 +3,9 @@ You can customize the update process by using custom scripts that run at the end
 
 To use this, you will need to complete the `setupopenflixr` once as it will create the files and directories referenced below to be used.
 
-Any user scripts you want to run should be executable shell scripts (.sh) located in `~/.openflixr/userscripts/`. 
+Any user scripts you want to run should be executable shell scripts (.sh) located in `~/.openflixr/userscripts/`. These scripts run in the lexical sort order (according to the C/POSIX locale character collation rules) of their names.
 
-By default, you will see one in there called `20_nginx.sh` (see below for more information about this file). Add any other scripts you want to run in this directory and they will run at the end of the updater. They can be named anything you want so long as they end with `.sh` and run in in the lexical sort order (according to the C/POSIX locale character collation rules) of their names.
+By default, you will see one in there called `20_nginx.sh` (see below for more information about this file). Add any other scripts you want to run in this directory and they will run at the end of the updater. They can be named anything you want so long as they end with `.sh` and are executable.
 
 Note that `~/.openflixr/userscripts.sh` or `~/.openflixr/userscripts/nginx.sh` will NOT be overwritten any time `setupopenflixr` is run and any changes made to them will be kept. If at any point either of these files get messed up from changes you made, you can delete the file and run the `setupopenflixr -f updater` to recreate the original file.
 
