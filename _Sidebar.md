@@ -9,6 +9,10 @@
      * [Folder Mounting](https://github.com/openflixr/Docs/wiki/Media-Folders#mounting-folders)
      * [Application Config](https://github.com/openflixr/Docs/wiki/Applications#configuration)
 
+**Weekly Updater**
+  1. [General](https://github.com/openflixr/Docs/wiki/Updater#general)
+  1. [Customizing the Updater](https://github.com/openflixr/Docs/wiki/Updater#customizing-the-updater)
+
 **[Issues & Troubleshooting](https://github.com/openflixr/Docs/wiki/Issues-&-Troubleshooting)**
   * [General](https://github.com/openflixr/Docs/wiki/Issues-&-Troubleshooting#general)
   * [Setup](https://github.com/openflixr/Docs/wiki/Setup#issues--troubleshooting)
