@@ -1,13 +1,23 @@
 # General
 You can customize the update process by using custom scripts that run at the end of the update. 
 
-To use this, you will need to complete the `setupopenflixr` once as it will create the files and directories referenced below to be used.
+# Initializing
+To use this and initialize the structure, you will need to have done one of the following:
+1) Gone through the FirstRun or ran `setupopenflixr` the for first time the after September 23, 2019
+1) If you have already run and completed `setupopenflixr` once, you can do the following to get this initialized:
+   1) Run `setupopenflixr`
+   1) Choose the "Fixes & Other Stuff" menu option
+   1) Choose the "Select specific fix to run" menu option
+   1) Choose "Run updater fix"
 
+# Details
 Any user scripts you want to run should be executable shell scripts (.sh) located in `~/.openflixr/userscripts/`. These scripts run in the lexical sort order (according to the C/POSIX locale character collation rules) of their names.
 
-By default, you will see one in there called `20_nginx.sh` (see below for more information about this file). Add any other scripts you want to run in this directory and they will run at the end of the updater. They can be named anything you want so long as they end with `.sh` and are executable.
+After initializing, you will see a scriptin `~/.openflixr/userscripts/` called `20_nginx.sh` (see below for more information about this file). Add any other scripts you want to run in this directory and they will run at the end of the updater. They can be named anything you want so long as they end with `.sh` and are executable.
 
-Note that `~/.openflixr/userscripts.sh` or `~/.openflixr/userscripts/nginx.sh` will NOT be overwritten any time `setupopenflixr` is run and any changes made to them will be kept. If at any point either of these files get messed up from changes you made, you can delete the file and run the `setupopenflixr -f updater` to recreate the original file.
+Note that `~/.openflixr/userscripts.sh` or `~/.openflixr/userscripts/nginx.sh` will NOT be overwritten any time `setupopenflixr` is run and any changes made to them will be kept. If at any point either of these files gets messed up from changes you made, you can delete the file and run the initializing steps above or `setupopenflixr -f updater` to recreate the original file(s); no other files will be removed or changed.
+
+If at any point you need to make sure the permissions are correct, you can run run the initializing steps above or `setupopenflixr -f permissions`.
 
 # Nginx
 A good example of this is if you want to add additional applications and access them through the reverse proxy. You can do this by adding a `.block` file to the directory `~/.openflixr/userscripts/.nginx/`. The `nginx.sh` will find these block files and then have them added to the openflixr reverse proxy.
