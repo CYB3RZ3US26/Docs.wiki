@@ -1,4 +1,13 @@
 # Getting set up
+
+****
+**IMPORTANT!**
+The scripts used here are no longer maintained and looking for a maintainer.
+If you are interested in maintaining this script, please post a message on the OpenFLIXR Discord server.
+
+You may continue using OpenFLIXR as is but support will be limited until a maintainer is found to update the code, etc.
+****
+
 ## Requirements
    Default specs are 2vCPU, 3GB RAM and a 100GB disk. You can add more vCPU’s and RAM to your liking.
    For detailed hardware specs, [have a look here](http://www.openflixr.com/forum/discussion/81/hardware-specs-for-openflixr).
